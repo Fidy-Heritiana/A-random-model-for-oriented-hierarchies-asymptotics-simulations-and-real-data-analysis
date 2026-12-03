@@ -1,0 +1,31 @@
+{
+  "title": "A random model for oriented hierarchies: asymptotics, simulations and real-data analysis",
+  "upload_type": "software",
+  "description": "<p>Code, data and results for a random model of oriented hierarchies made of implicative chains (statistical implicative analysis). An Ewens partition of the variables (parameter &theta;) carries a uniform oriented hierarchy on each block, conditioned on every block being a chain. The partition then has probability proportional to &theta;<sup>k</sup> &prod; (m<sub>i</sub>&minus;1)!/C<sub>m<sub>i</sub>&minus;1</sub> and generating function exp(&theta; u S(z)), S(z) = &sum; z<sup>m</sup>/binom(2m&minus;2, m&minus;1).</p><ul><li>Python package <code>oriented_chains</code>: exact laws of the number of blocks, of the block sizes and of the largest block; asymptotic formulas (mean and variance of order n<sup>3/5</sup>, central limit theorem, Poisson law of small blocks, Gumbel law of the largest block, maximal height H<sub>n</sub> = M<sub>n</sub> &minus; 1); exact sampler; maximum-likelihood estimation of &theta;.</li><li>Scripts and reports comparing the limit theorems with exact computations and simulations.</li><li>Real hierarchies: 75 animal characteristics (CHIC) and three Guttman-type data sets from mathematics education (fraction subtraction, TIMSS 2003, ECPE), with the estimation of &theta; and a comparison with the Ewens law.</li><li>A notebook (demo.ipynb, Colab and Binder) and an interactive Streamlit app (streamlit_app.py).</li></ul><p>The code is released under the MIT licence. The Guttman-type hierarchies were built from data of the R package CDM (GPL &ge; 2) with the code of doi:10.5281/zenodo.24544349; only the hierarchies are included.</p>",
+  "creators": [
+    {
+      "name": "Andrianarivony, Fidy Heritiana",
+      "orcid": "0009-0008-5371-3262"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "oriented hierarchy",
+    "statistical implicative analysis",
+    "Ewens sampling formula",
+    "Gibbs partition",
+    "analytic combinatorics",
+    "saddle-point method",
+    "central limit theorem",
+    "Gumbel distribution",
+    "Guttman scale"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24544349",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "version": "2.0.0"
+}
