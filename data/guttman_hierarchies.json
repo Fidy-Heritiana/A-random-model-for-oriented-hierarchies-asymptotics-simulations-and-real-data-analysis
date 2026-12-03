@@ -1,0 +1,428 @@
+{
+ "description": "Oriented hierarchies of three didactics data sets, built with the exact maximal-cohesion rule of https://github.com/Fidy-Heritiana/oriented-hierarchies-sia (raw data: R package CDM). Trees are nested pairs of item labels; loevinger_H is given for each block of size >= 2, read in the order of its leaves.",
+ "hierarchies": {
+  "fraction/entropic": {
+   "data": "Fraction subtraction (Tatsuoka), 536 students x 20 items",
+   "N": 536,
+   "n": 20,
+   "intensity": "entropic",
+   "blocks": [
+    [
+     "I7",
+     "I8"
+    ],
+    [
+     "I10",
+     "I16"
+    ],
+    [
+     [
+      [
+       "I13",
+       "I2"
+      ],
+      "I5"
+     ],
+     "I9"
+    ],
+    [
+     "I15",
+     [
+      "I3",
+      "I6"
+     ]
+    ],
+    [
+     [
+      "I17",
+      "I11"
+     ],
+     "I4"
+    ],
+    [
+     "I18",
+     "I1"
+    ],
+    [
+     "I19",
+     "I14"
+    ],
+    [
+     "I20",
+     "I12"
+    ]
+   ],
+   "loevinger_H": [
+    0.7774,
+    0.7433,
+    0.5058,
+    0.7452,
+    0.6984,
+    0.5576,
+    0.8916,
+    0.8064
+   ]
+  },
+  "fraction/classical": {
+   "data": "Fraction subtraction (Tatsuoka), 536 students x 20 items",
+   "N": 536,
+   "n": 20,
+   "intensity": "classical",
+   "blocks": [
+    [
+     "I4",
+     "I8"
+    ],
+    [
+     [
+      "I7",
+      "I11"
+     ],
+     [
+      "I3",
+      "I6"
+     ]
+    ],
+    [
+     "I10",
+     "I12"
+    ],
+    [
+     [
+      "I13",
+      "I5"
+     ],
+     "I9"
+    ],
+    [
+     "I17",
+     "I16"
+    ],
+    [
+     "I18",
+     [
+      "I1",
+      "I2"
+     ]
+    ],
+    [
+     [
+      "I19",
+      "I20"
+     ],
+     [
+      "I15",
+      "I14"
+     ]
+    ]
+   ],
+   "loevinger_H": [
+    0.7755,
+    0.6648,
+    0.7836,
+    0.4996,
+    0.7307,
+    0.6923,
+    0.7704
+   ]
+  },
+  "timss/entropic": {
+   "data": "TIMSS 2003, 757 US 8th graders x 23 mathematics items",
+   "N": 757,
+   "n": 23,
+   "intensity": "entropic",
+   "blocks": [
+    [
+     [
+      "T3",
+      "T1"
+     ],
+     "T22"
+    ],
+    "T5",
+    [
+     "T10",
+     "T9"
+    ],
+    [
+     "T13",
+     "T15"
+    ],
+    [
+     "T14",
+     "T2"
+    ],
+    [
+     "T17",
+     "T4"
+    ],
+    [
+     "T18",
+     [
+      "T12",
+      "T16"
+     ]
+    ],
+    [
+     "T19",
+     "T8"
+    ],
+    [
+     "T20",
+     "T6"
+    ],
+    [
+     "T21",
+     "T7"
+    ],
+    [
+     "T23",
+     "T11"
+    ]
+   ],
+   "loevinger_H": [
+    0.4551,
+    null,
+    0.2876,
+    0.2751,
+    0.3549,
+    0.2057,
+    0.4191,
+    0.6899,
+    0.8524,
+    0.4106,
+    0.2401
+   ]
+  },
+  "timss/classical": {
+   "data": "TIMSS 2003, 757 US 8th graders x 23 mathematics items",
+   "N": 757,
+   "n": 23,
+   "intensity": "classical",
+   "blocks": [
+    [
+     "T4",
+     [
+      "T5",
+      "T2"
+     ]
+    ],
+    [
+     [
+      "T10",
+      [
+       "T23",
+       [
+        "T12",
+        "T8"
+       ]
+      ]
+     ],
+     "T9"
+    ],
+    [
+     "T14",
+     "T7"
+    ],
+    [
+     [
+      "T18",
+      "T17"
+     ],
+     [
+      [
+       "T3",
+       "T1"
+      ],
+      "T22"
+     ]
+    ],
+    [
+     [
+      "T19",
+      "T16"
+     ],
+     "T6"
+    ],
+    [
+     "T20",
+     "T11"
+    ],
+    [
+     "T21",
+     [
+      "T13",
+      "T15"
+     ]
+    ]
+   ],
+   "loevinger_H": [
+    0.185,
+    0.3819,
+    0.425,
+    0.3111,
+    0.5885,
+    0.7043,
+    0.2601
+   ]
+  },
+  "ecpe/entropic": {
+   "data": "ECPE grammar test, 2922 examinees x 28 items",
+   "N": 2922,
+   "n": 28,
+   "intensity": "entropic",
+   "blocks": [
+    "E1",
+    "E2",
+    [
+     "E3",
+     "E7"
+    ],
+    "E4",
+    "E6",
+    "E9",
+    "E10",
+    "E11",
+    [
+     "E12",
+     "E15"
+    ],
+    "E13",
+    "E14",
+    "E16",
+    "E17",
+    "E19",
+    [
+     "E20",
+     "E5"
+    ],
+    "E21",
+    [
+     "E22",
+     "E28"
+    ],
+    "E23",
+    [
+     "E24",
+     "E18"
+    ],
+    "E25",
+    "E26",
+    [
+     "E27",
+     "E8"
+    ]
+   ],
+   "loevinger_H": [
+    null,
+    null,
+    0.2249,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0.4113,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0.3558,
+    null,
+    0.284,
+    null,
+    0.2248,
+    null,
+    null,
+    0.2862
+   ]
+  },
+  "ecpe/classical": {
+   "data": "ECPE grammar test, 2922 examinees x 28 items",
+   "N": 2922,
+   "n": 28,
+   "intensity": "classical",
+   "blocks": [
+    [
+     [
+      [
+       [
+        "E3",
+        "E10"
+       ],
+       "E11"
+      ],
+      "E23"
+     ],
+     "E2"
+    ],
+    [
+     [
+      "E12",
+      "E4"
+     ],
+     "E5"
+    ],
+    [
+     "E14",
+     "E8"
+    ],
+    [
+     [
+      "E20",
+      "E7"
+     ],
+     "E15"
+    ],
+    [
+     [
+      "E24",
+      "E21"
+     ],
+     "E18"
+    ],
+    [
+     "E25",
+     [
+      [
+       "E22",
+       "E16"
+      ],
+      [
+       "E19",
+       "E28"
+      ]
+     ]
+    ],
+    [
+     "E26",
+     [
+      "E13",
+      "E1"
+     ]
+    ],
+    [
+     [
+      [
+       "E27",
+       "E9"
+      ],
+      "E6"
+     ],
+     "E17"
+    ]
+   ],
+   "loevinger_H": [
+    0.1504,
+    0.3373,
+    0.2065,
+    0.3414,
+    0.2051,
+    0.1753,
+    0.1031,
+    0.2098
+   ]
+  }
+ }
+}
