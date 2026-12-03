@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite them as below."
+title: "A random model for oriented hierarchies: asymptotics, simulations and real-data analysis"
+authors:
+  - family-names: "Andrianarivony"
+    given-names: "Fidy Heritiana"
+    orcid: "https://orcid.org/0009-0008-5371-3262"
+repository-code: "https://github.com/Fidy-Heritiana/A-random-model-for-oriented-hierarchies-asymptotics-simulations-and-real-data-analysis"
+license: MIT
+version: "2.0.0"
+keywords:
+  - oriented hierarchy
+  - statistical implicative analysis
+  - Ewens sampling formula
+  - Gibbs partition
+  - analytic combinatorics
+  - saddle-point method
+  - Gumbel distribution
+  - Guttman scale

@@ -1,12 +1,17 @@
 # A random model for oriented hierarchies: asymptotics, simulations and real-data analysis
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Fidy-Heritiana/A-random-model-for-oriented-hierarchies-asymptotics-simulations-and-real-data-analysis/blob/main/demo.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Fidy-Heritiana/A-random-model-for-oriented-hierarchies-asymptotics-simulations-and-real-data-analysis/main?labpath=demo.ipynb)
+[![Streamlit app](https://img.shields.io/badge/Streamlit-Live%20app-FF4B4B?logo=streamlit&logoColor=white)](https://oriented-chains.streamlit.app/)
+
 Oriented hierarchies are the structures built by Statistical Implicative Analysis (SIA, R. Gras): the variables are split into blocks, and each block carries a binary tree whose leaves are ordered. The simplest blocks are **implicative chains** `a1 => a2 => ... => am`, as in a Guttman scale.
 
 This repository studies a random model of oriented hierarchies made of chains, the **chain model**. It contains:
 
 - a Python package, `oriented_chains`, that computes the exact laws of the model, its asymptotic approximations, an exact sampler and the maximum-likelihood estimate of the parameter;
 - scripts that check the limit theorems against exact computations and simulations;
-- an analysis of real hierarchies: 75 animal characteristics (CHIC) and three Guttman-type data sets from mathematics education.
+- an analysis of real hierarchies: 75 animal characteristics (CHIC) and three Guttman-type data sets from mathematics education;
+- a demonstration notebook (`demo.ipynb`, runs in Colab or Binder) and an interactive Streamlit app (`streamlit_app.py`).
 
 ## Correction notice
 
@@ -81,6 +86,17 @@ h = oc.chain_hierarchy(20, theta=1.5, rng=1)     # exact sample: a list of chain
 print(oc.estimate_theta(n=75, k=21))             # theta_hat = 1.576 (chain, n=75, k=21), 95% CI [0.741, 3.35]
 ```
 
+## Demos
+
+**In the browser, without installation:** open `demo.ipynb` with the Colab or Binder badge above and run all cells (about a minute). The notebook runs the random experiment, the exact sampler, the limit laws of the number of blocks and of the largest block, and the real-data analysis.
+
+**Interactive app:** the Streamlit app runs the experiment step by step, draws exact samples, and shows the exact laws of K_n and M_n next to their normal and Gumbel approximations, the real hierarchies, and the estimation of θ for block sizes that you type in. Online: https://oriented-chains.streamlit.app/. Locally:
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
 ## Reproducing the results
 
 Each script writes a Markdown report in `results/` and its figures in `results/figures/`:
@@ -120,6 +136,8 @@ Data provenance is described in [`data/README.md`](data/README.md).
 ## Repository layout
 
 ```
+demo.ipynb              demonstration notebook (Colab, Binder)
+streamlit_app.py        interactive app
 oriented_chains/        Python package
   model.py              exact laws: h_n, K_n, X_n(m), M_n, likelihood (chain, Ewens and comb weights)
   asymptotics.py        saddle point and limit theorems
@@ -131,6 +149,10 @@ data/                   real hierarchies (JSON) and their provenance
 results/                reports (Markdown, JSON) and figures
 tests/                  pytest suite
 ```
+
+## Citation
+
+If you use this code or these data, please cite the repository (see [`CITATION.cff`](CITATION.cff)). The code is released under the MIT licence ([`LICENSE`](LICENSE)).
 
 ## References
 
