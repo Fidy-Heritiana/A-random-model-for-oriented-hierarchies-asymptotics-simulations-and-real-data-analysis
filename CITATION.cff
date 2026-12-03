@@ -8,6 +8,12 @@ authors:
 repository-code: "https://github.com/Fidy-Heritiana/A-random-model-for-oriented-hierarchies-asymptotics-simulations-and-real-data-analysis"
 license: MIT
 version: "2.0.0"
+doi: "10.5281/zenodo.24799480"
+date-released: "2026-12-03"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24799479"
+    description: "Concept DOI (all versions)"
 keywords:
   - oriented hierarchy
   - statistical implicative analysis

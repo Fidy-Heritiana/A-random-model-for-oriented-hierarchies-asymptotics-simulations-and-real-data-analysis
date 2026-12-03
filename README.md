@@ -3,6 +3,7 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Fidy-Heritiana/A-random-model-for-oriented-hierarchies-asymptotics-simulations-and-real-data-analysis/blob/main/demo.ipynb)
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Fidy-Heritiana/A-random-model-for-oriented-hierarchies-asymptotics-simulations-and-real-data-analysis/main?labpath=demo.ipynb)
 [![Streamlit app](https://img.shields.io/badge/Streamlit-Live%20app-FF4B4B?logo=streamlit&logoColor=white)](https://oriented-chains.streamlit.app/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24799480.svg)](https://doi.org/10.5281/zenodo.24799480)
 
 Oriented hierarchies are the structures built by Statistical Implicative Analysis (SIA, R. Gras): the variables are split into blocks, and each block carries a binary tree whose leaves are ordered. The simplest blocks are **implicative chains** `a1 => a2 => ... => am`, as in a Guttman scale.
 
@@ -152,7 +153,13 @@ tests/                  pytest suite
 
 ## Citation
 
-If you use this code or these data, please cite the repository (see [`CITATION.cff`](CITATION.cff)). The code is released under the MIT licence ([`LICENSE`](LICENSE)).
+Archived version of this repository (version 2.0.0): [doi:10.5281/zenodo.24799480](https://doi.org/10.5281/zenodo.24799480). The DOI [10.5281/zenodo.24799479](https://doi.org/10.5281/zenodo.24799479) always points to the latest version.
+
+If you use this code or these data, please cite the archive (see [`CITATION.cff`](CITATION.cff)):
+
+> F. H. Andrianarivony (2026). *A random model for oriented hierarchies: asymptotics, simulations and real-data analysis* (version 2.0.0) [software]. Zenodo. https://doi.org/10.5281/zenodo.24799480
+
+The code is released under the MIT licence ([`LICENSE`](LICENSE)).
 
 ## References
 
